@@ -1,0 +1,19 @@
+Metadata-Version: 2.4
+Name: lora-vs-fft-eval
+Version: 0.1.0
+Summary: Implementacja LoRA od podstaw z interfejsem scikit-learn oraz eksperymentalne porównanie z pełnym fine-tuningiem modeli Transformer.
+Author: ML Research & Engineering Team
+License: MIT
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+Requires-Dist: numpy>=1.26.0
+Requires-Dist: pandas>=2.1.0
+Requires-Dist: scipy>=1.11.0
+Requires-Dist: scikit-learn>=1.4.0
+Requires-Dist: torch>=2.2.0
+Requires-Dist: transformers>=4.40.0
+Requires-Dist: datasets>=2.18.0
+Requires-Dist: matplotlib>=3.8.0
+Provides-Extra: dev
+Requires-Dist: pytest>=8.0.0; extra == "dev"
+Requires-Dist: ruff>=0.4.0; extra == "dev"
